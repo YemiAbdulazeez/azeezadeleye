@@ -4612,11 +4612,109 @@ button.animate-btn::after,
   margin-bottom: 32px;
   color: var(--white-72);
 }
+button.action-down {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  cursor: pointer;
+  color: inherit;
+}
 .sidebar-user .action-down {
   display: flex;
   align-items: center;
   gap: 8px;
   color: var(--white-72);
+}
+.section-about button.action-down {
+  color: rgba(0, 0, 0, 0.72);
+}
+.resume-chooser {
+  position: fixed;
+  inset: 0;
+  z-index: 3000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(0, 0, 0, 0.45);
+}
+.resume-chooser[hidden] {
+  display: none;
+}
+.resume-chooser-card {
+  width: min(440px, 100%);
+  background: #fff;
+  color: #111;
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.18);
+}
+.resume-chooser-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+.resume-chooser-head h5 {
+  margin: 0;
+}
+.resume-chooser-close {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.06);
+  cursor: pointer;
+}
+.resume-chooser-card > p {
+  margin-bottom: 18px;
+}
+.resume-option {
+  display: block;
+  padding: 14px 16px;
+  margin-bottom: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 14px;
+  text-decoration: none;
+  color: inherit;
+}
+.resume-option:last-child {
+  margin-bottom: 0;
+}
+.resume-option:hover {
+  border-color: #f28500;
+}
+.resume-option strong {
+  display: block;
+  margin-bottom: 4px;
+}
+.resume-option span {
+  display: block;
+  color: rgba(0, 0, 0, 0.56);
+  line-height: 1.5;
+}
+.dark-mode .resume-chooser-card {
+  background: #171717;
+  color: #f5f5f5;
+}
+.dark-mode .resume-chooser-close {
+  background: rgba(255, 255, 255, 0.08);
+  color: #f5f5f5;
+}
+.dark-mode .resume-option {
+  border-color: rgba(255, 255, 255, 0.12);
+}
+.dark-mode .resume-option span,
+.dark-mode .resume-chooser-card .text-black-56 {
+  color: rgba(255, 255, 255, 0.64);
 }
 .sidebar-user .action-down:hover {
   color: var(--primary);
@@ -6631,6 +6729,26 @@ button.animate-btn::after,
 }
 .service-accordion_item .accordion-content {
   margin-bottom: 32px;
+}
+.service-accordion_item .accordion-content .case-lead {
+  margin-bottom: 14px;
+}
+.service-accordion_item .accordion-content .case-note {
+  margin-top: 16px;
+  margin-bottom: 0;
+}
+.service-accordion_item .accordion-content .case-list {
+  margin: 0;
+  padding-left: 1.25rem;
+}
+.service-accordion_item .accordion-content .case-list li {
+  list-style: disc;
+  margin-bottom: 10px;
+  padding-left: 6px;
+  line-height: 1.6;
+}
+.service-accordion_item .accordion-content .case-list li:last-child {
+  margin-bottom: 0;
 }
 .service-accordion_item .service-tag {
   display: flex;

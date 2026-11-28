@@ -15,7 +15,7 @@
     />
     <meta
       name="description"
-      content="Dimpified - A comprehensive website builder, booking, and payment platform for service-based businesses. Increase customer acquisition by 62% with customizable templates."
+      content="Dimpified is a vertical SaaS platform for service businesses. I led architecture, API contracts, and the path from concept to alpha for booking, appointments, payments, and order tracking."
     />
 
     <!-- font -->
@@ -320,9 +320,9 @@
               Dimpified
             </h5>
             <p class="introduce text-white-72 letter-space--05 text-body-3">
-              A comprehensive no-code website builder, booking, and payment
-              platform for service-based businesses. Increased customer
-              acquisition by 62% with enhanced UX and customizable templates.
+              Vertical SaaS for service businesses. I defined the
+              architecture, database models, and API contracts, and took
+              booking, payments, and order tracking from concept to alpha.
             </p>
             <div class="br-line"></div>
             <div class="action-group">
@@ -374,12 +374,10 @@
                     appointment scheduling, payment processing, and customer
                     management into one seamless ecosystem.
                     <br /><br />
-                    The platform addresses the common pain points of small
-                    service businesses by providing professional online
-                    presence, automated booking systems, and integrated payment
-                    solutions without requiring technical expertise. Businesses
-                    using Dimpified reported 62% more new customers within 3
-                    months of implementation.
+                    I led the technical path from concept to alpha: booking,
+                    appointments, payments, and order tracking on one set of
+                    models and API contracts. The sections below cover the
+                    situation, what I did, the results, and what I learned.
                   </p>
 
                   <div class="wg-work work-image">
@@ -394,288 +392,97 @@
                 </div>
                 <!-- /Overview Section -->
 
-                <!-- Core Features Section -->
+                <!-- CARL -->
                 <div id="features" class="section-service flat-spacing">
-                  <div
-                    class="sect-tag text-caption fw-medium effectFade fadeUp no-div mb-0"
-                  >
+                  <div class="sect-tag text-caption fw-medium effectFade fadeUp no-div mb-0">
                     <i class="icon icon-service"></i>
-                    Platform Capabilities
+                    How the work went
                   </div>
-                  <div class="" id="accordion-service">
-                    <div
-                      class="service-accordion_item scrolling-effect effectBottom"
-                      role="presentation"
-                    >
-                      <div
-                        class="accordion-action"
-                        data-bs-target="#feature-1"
-                        role="button"
-                        data-bs-toggle="collapse"
-                        aria-controls="feature-1"
-                        aria-expanded="true"
-                      >
-                        <h4 class="text letter-space--2 text-black-72">
-                          Website Builder with Industry Templates
-                        </h4>
-                        <div class="ic-wrap">
-                          <span class="ic-accordion-custom"></span>
+                  <div id="accordion-carl">
+                    <div class="service-accordion_item scrolling-effect effectBottom" role="presentation">
+                      <div class="accordion-action" data-bs-target="#carl-context" role="button" data-bs-toggle="collapse" aria-controls="carl-context" aria-expanded="true">
+                        <h4 class="text letter-space--2 text-black-72">The situation</h4>
+                        <div class="ic-wrap"><span class="ic-accordion-custom"></span></div>
+                      </div>
+                      <div id="carl-context" class="collapse show" data-bs-parent="#accordion-carl">
+                        <div class="accordion-content">
+                          <p class="service-desc text-black-56 case-lead">
+                            Dimpified is a SaaS platform for service businesses such as barbershops, salons, gyms, and spas.
+                          </p>
+                          <ul class="service-desc text-black-56 case-list">
+                            <li>The product had to cover booking, appointments, payments, and order tracking.</li>
+                            <li>It still had to get from concept to a launchable alpha.</li>
+                            <li>Engineering, design, and QA were working the same release.</li>
+                            <li>Without a shared architecture, database model, and API contract, each group would have defined booking and payment differently.</li>
+                          </ul>
                         </div>
                       </div>
-                      <div
-                        id="feature-1"
-                        class="collapse show"
-                        data-bs-parent="#accordion-service"
-                      >
+                    </div>
+                    <div class="br-line scrolling-effect effectBottom"></div>
+                    <div class="service-accordion_item scrolling-effect effectBottom" role="presentation">
+                      <div class="accordion-action collapsed" data-bs-target="#carl-action" role="button" data-bs-toggle="collapse" aria-controls="carl-action" aria-expanded="false">
+                        <h4 class="text letter-space--2 text-black-72">What I did</h4>
+                        <div class="ic-wrap"><span class="ic-accordion-custom"></span></div>
+                      </div>
+                      <div id="carl-action" class="collapse" data-bs-parent="#accordion-carl">
                         <div class="accordion-content">
-                          <div class="tf-grid-layout sm-col-2">
-                            <div class="service-image">
-                              <div class="wrap_image">
-                                <img
-                                  width="340"
-                                  height="206"
-                                  src="../../assets/images/section/template.png"
-                                  alt="Website Templates"
-                                />
-                              </div>
-                            </div>
-                          </div>
-                          <div class="service-tag">
-                            <a
-                              href="#"
-                              class="tag-item text-body-3 fw-medium text-black-72 link"
-                            >
-                              Industry Templates
-                            </a>
-                            <a
-                              href="#"
-                              class="tag-item text-body-3 fw-medium text-black-72 link"
-                            >
-                              No-Code Editor
-                            </a>
-                            <a
-                              href="#"
-                              class="tag-item text-body-3 fw-medium text-black-72 link"
-                            >
-                              Mobile Responsive
-                            </a>
-                          </div>
-                          <p class="service-desc text-black-56">
-                            Professional, customizable templates for
-                            barbershops, salons, gyms, spas, and other service
-                            businesses. Drag-and-drop editor with no coding
-                            required, fully responsive design, and built-in SEO
-                            optimization.
+                          <p class="service-desc text-black-56 case-lead">
+                            As technical lead, I set the structure the rest of the team built on.
+                          </p>
+                          <ul class="service-desc text-black-56 case-list">
+                            <li>Designed the core components and the application architecture.</li>
+                            <li>Wrote the database models and the API contracts.</li>
+                            <li>Built a set of reusable frontend components.</li>
+                            <li>Specified one flow: an appointment creates an order, and a payment updates that order.</li>
+                            <li>Coordinated engineering, design, and QA from concept through alpha.</li>
+                          </ul>
+                          <p class="service-desc text-black-56 case-note">
+                            Design used the same states the API returned. QA tested booking through to payment against those contracts, not against a mock that would not survive launch.
                           </p>
                         </div>
                       </div>
                     </div>
                     <div class="br-line scrolling-effect effectBottom"></div>
-                    <div
-                      class="service-accordion_item scrolling-effect effectBottom"
-                      role="presentation"
-                    >
-                      <div
-                        class="accordion-action collapsed"
-                        data-bs-target="#feature-2"
-                        role="button"
-                        data-bs-toggle="collapse"
-                        aria-controls="feature-2"
-                        aria-expanded="true"
-                      >
-                        <h4 class="text letter-space--2 text-black-72">
-                          Smart Booking & Scheduling System
-                        </h4>
-                        <div class="ic-wrap">
-                          <span class="ic-accordion-custom"></span>
-                        </div>
+                    <div class="service-accordion_item scrolling-effect effectBottom" role="presentation">
+                      <div class="accordion-action collapsed" data-bs-target="#carl-result" role="button" data-bs-toggle="collapse" aria-controls="carl-result" aria-expanded="false">
+                        <h4 class="text letter-space--2 text-black-72">The results</h4>
+                        <div class="ic-wrap"><span class="ic-accordion-custom"></span></div>
                       </div>
-                      <div
-                        id="feature-2"
-                        class="collapse"
-                        data-bs-parent="#accordion-service"
-                      >
+                      <div id="carl-result" class="collapse" data-bs-parent="#accordion-carl">
                         <div class="accordion-content">
-                          <div class="tf-grid-layout sm-col-2">
-                            <div class="service-image">
-                              <div class="wrap_image">
-                                <img
-                                  width="340"
-                                  height="206"
-                                  src="../../assets/images/section/book.png"
-                                  alt="Calendar Management"
-                                />
-                              </div>
-                            </div>
-                          </div>
-                          <div class="service-tag">
-                            <a
-                              href="#"
-                              class="tag-item text-body-3 fw-medium text-black-72 link"
-                            >
-                              Calendar Integration
-                            </a>
-                            <a
-                              href="#"
-                              class="tag-item text-body-3 fw-medium text-black-72 link"
-                            >
-                              Staff Management
-                            </a>
-                            <a
-                              href="#"
-                              class="tag-item text-body-3 fw-medium text-black-72 link"
-                            >
-                              Automated Reminders
-                            </a>
-                          </div>
-                          <p class="service-desc text-black-56">
-                            Intuitive booking system with real-time calendar
-                            integration, staff scheduling, resource allocation,
-                            and automated email/SMS reminders. Customers can
-                            book appointments 24/7 with instant availability
-                            checking.
+                          <p class="service-desc text-black-56 case-lead">
+                            The product reached alpha with the core loop in place.
                           </p>
+                          <ul class="service-desc text-black-56 case-list">
+                            <li>A customer can book.</li>
+                            <li>The business can manage the appointment, take payment, and track the order.</li>
+                            <li>Database models, API contracts, and shared components stayed the base for that loop.</li>
+                            <li>Later modules did not each invent a second booking or payment object.</li>
+                          </ul>
                         </div>
                       </div>
                     </div>
                     <div class="br-line scrolling-effect effectBottom"></div>
-                    <div
-                      class="service-accordion_item scrolling-effect effectBottom"
-                      role="presentation"
-                    >
-                      <div
-                        class="accordion-action collapsed"
-                        data-bs-target="#feature-3"
-                        role="button"
-                        data-bs-toggle="collapse"
-                        aria-controls="feature-3"
-                        aria-expanded="true"
-                      >
-                        <h4 class="text letter-space--2 text-black-72">
-                          Integrated Payment Processing
-                        </h4>
-                        <div class="ic-wrap">
-                          <span class="ic-accordion-custom"></span>
-                        </div>
+                    <div class="service-accordion_item scrolling-effect effectBottom" role="presentation">
+                      <div class="accordion-action collapsed" data-bs-target="#carl-learning" role="button" data-bs-toggle="collapse" aria-controls="carl-learning" aria-expanded="false">
+                        <h4 class="text letter-space--2 text-black-72">What I learned</h4>
+                        <div class="ic-wrap"><span class="ic-accordion-custom"></span></div>
                       </div>
-                      <div
-                        id="feature-3"
-                        class="collapse"
-                        data-bs-parent="#accordion-service"
-                      >
+                      <div id="carl-learning" class="collapse" data-bs-parent="#accordion-carl">
                         <div class="accordion-content">
-                          <div class="tf-grid-layout sm-col-2">
-                            <div class="service-image">
-                              <div class="wrap_image">
-                                <img
-                                  width="340"
-                                  height="206"
-                                  src="../../assets/images/section/pay.png"
-                                  alt="Payment Dashboard"
-                                />
-                              </div>
-                            </div>
-                          </div>
-                          <div class="service-tag">
-                            <a
-                              href="#"
-                              class="tag-item text-body-3 fw-medium text-black-72 link"
-                            >
-                              Multi-Gateway Support
-                            </a>
-                            <a
-                              href="#"
-                              class="tag-item text-body-3 fw-medium text-black-72 link"
-                            >
-                              Secure Transactions
-                            </a>
-                            <a
-                              href="#"
-                              class="tag-item text-body-3 fw-medium text-black-72 link"
-                            >
-                              Automated Invoicing
-                            </a>
-                          </div>
-                          <p class="service-desc text-black-56">
-                            Built-in payment processing with support for
-                            multiple payment gateways, secure transaction
-                            handling, automated invoicing, and comprehensive
-                            financial reporting. PCI-DSS compliant with
-                            end-to-end encryption.
-                          </p>
-                        </div>
-                      </div>
-                    </div>
-                    <div class="br-line scrolling-effect effectBottom"></div>
-                    <div
-                      class="service-accordion_item scrolling-effect effectBottom"
-                      role="presentation"
-                    >
-                      <div
-                        class="accordion-action collapsed"
-                        data-bs-target="#feature-4"
-                        role="button"
-                        data-bs-toggle="collapse"
-                        aria-controls="feature-4"
-                        aria-expanded="true"
-                      >
-                        <h4 class="text letter-space--2 text-black-72">
-                          Business Analytics Dashboard
-                        </h4>
-                        <div class="ic-wrap">
-                          <span class="ic-accordion-custom"></span>
-                        </div>
-                      </div>
-                      <div
-                        id="feature-4"
-                        class="collapse"
-                        data-bs-parent="#accordion-service"
-                      >
-                        <div class="accordion-content">
-                          <div class="tf-grid-layout sm-col-2">
-                            <div class="service-image">
-                              <div class="wrap_image">
-                                <img
-                                  width="340"
-                                  height="206"
-                                  src="../../assets/images/section/dimp-dashboard.png"
-                                  alt="Analytics Dashboard"
-                                />
-                              </div>
-                            </div>
-                          </div>
-                          <div class="service-tag">
-                            <a
-                              href="#"
-                              class="tag-item text-body-3 fw-medium text-black-72 link"
-                            >
-                              Real-time Metrics
-                            </a>
-                            <a
-                              href="#"
-                              class="tag-item text-body-3 fw-medium text-black-72 link"
-                            >
-                              Revenue Tracking
-                            </a>
-                            <a
-                              href="#"
-                              class="tag-item text-body-3 fw-medium text-black-72 link"
-                            >
-                              Customer Insights
-                            </a>
-                          </div>
-                          <p class="service-desc text-black-56">
-                            Comprehensive dashboard providing real-time business
-                            insights, revenue tracking, customer analytics, and
-                            performance metrics. Customizable widgets and
-                            reports for data-driven decision making.
-                          </p>
+                          <ul class="service-desc text-black-56 case-list">
+                            <li>Booking, payment, and order tracking only work as a business if they share the same IDs.</li>
+                            <li>Engineering, design, and QA started moving together once those IDs were written down.</li>
+                            <li>Alpha was the right checkpoint. It proved the contracts with a real booking and payment path.</li>
+                            <li>Adding more industry-specific screens on an untested model would have locked in the wrong structure.</li>
+                          </ul>
                         </div>
                       </div>
                     </div>
                   </div>
                 </div>
-                <!-- /Core Features Section -->
+                <!-- /CARL -->
+
 
                 <!-- Tech Stack Section -->
                 <div id="tech-stack" class="section-tech-stack flat-spacing">

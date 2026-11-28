@@ -382,6 +382,8 @@
                     module. This sits in my current work leading MSME and
                     enterprise systems, including API and data architectures
                     built for high-volume transactions and production uptime.
+                    The sections below cover the situation, what I did, the
+                    results, and what I learned.
                   </p>
 
                   <div class="wg-work work-image">
@@ -396,160 +398,95 @@
                 </div>
                 <!-- /Overview Section -->
 
-                <!-- Core Features Section -->
+                <!-- CARL -->
                 <div id="features" class="section-service flat-spacing">
-                  <div
-                    class="sect-tag text-caption fw-medium effectFade fadeUp no-div mb-0"
-                  >
+                  <div class="sect-tag text-caption fw-medium effectFade fadeUp no-div mb-0">
                     <i class="icon icon-service"></i>
-                    Platform Capabilities
+                    How the work went
                   </div>
-                  <div id="accordion-service">
-                    <div
-                      class="service-accordion_item scrolling-effect effectBottom"
-                      role="presentation"
-                    >
-                      <div
-                        class="accordion-action"
-                        data-bs-target="#feature-1"
-                        role="button"
-                        data-bs-toggle="collapse"
-                        aria-controls="feature-1"
-                        aria-expanded="true"
-                      >
-                        <h4 class="text letter-space--2 text-black-72">
-                          Point of sale, inventory, and vendors
-                        </h4>
-                        <div class="ic-wrap">
-                          <span class="ic-accordion-custom"></span>
-                        </div>
+                  <div id="accordion-carl">
+                    <div class="service-accordion_item scrolling-effect effectBottom" role="presentation">
+                      <div class="accordion-action" data-bs-target="#carl-context" role="button" data-bs-toggle="collapse" aria-controls="carl-context" aria-expanded="true">
+                        <h4 class="text letter-space--2 text-black-72">The situation</h4>
+                        <div class="ic-wrap"><span class="ic-accordion-custom"></span></div>
                       </div>
-                      <div
-                        id="feature-1"
-                        class="collapse show"
-                        data-bs-parent="#accordion-service"
-                      >
+                      <div id="carl-context" class="collapse show" data-bs-parent="#accordion-carl">
                         <div class="accordion-content">
-                          <p class="service-desc text-black-56">
-                            Point of sale, inventory and vendor management share
-                            one transaction path. A sale updates stock, a
-                            vendor receipt updates what the counter can sell,
-                            and the books stay tied to the same records instead
-                            of a nightly reconciliation between separate tools.
+                          <p class="service-desc text-black-56 case-lead">
+                            Businesses were running the counter, stock, vendors, and staff access as separate tools.
+                          </p>
+                          <ul class="service-desc text-black-56 case-list">
+                            <li>End-of-day reporting meant exporting each tool.</li>
+                            <li>Remsana is the business operating system meant to hold those records together.</li>
+                            <li>The product already had modules. The gap was making them describe the same business.</li>
+                            <li>A sale, a stock movement, a role change, and a report had to line up.</li>
+                          </ul>
+                          <p class="service-desc text-black-56 case-note">
+                            This sits in my current role leading engineering for MSME and enterprise operating systems.
                           </p>
                         </div>
                       </div>
                     </div>
                     <div class="br-line scrolling-effect effectBottom"></div>
-                    <div
-                      class="service-accordion_item scrolling-effect effectBottom"
-                      role="presentation"
-                    >
-                      <div
-                        class="accordion-action collapsed"
-                        data-bs-target="#feature-2"
-                        role="button"
-                        data-bs-toggle="collapse"
-                        aria-controls="feature-2"
-                        aria-expanded="false"
-                      >
-                        <h4 class="text letter-space--2 text-black-72">
-                          Teams, roles, and audit trails
-                        </h4>
-                        <div class="ic-wrap">
-                          <span class="ic-accordion-custom"></span>
-                        </div>
+                    <div class="service-accordion_item scrolling-effect effectBottom" role="presentation">
+                      <div class="accordion-action collapsed" data-bs-target="#carl-action" role="button" data-bs-toggle="collapse" aria-controls="carl-action" aria-expanded="false">
+                        <h4 class="text letter-space--2 text-black-72">What I did</h4>
+                        <div class="ic-wrap"><span class="ic-accordion-custom"></span></div>
                       </div>
-                      <div
-                        id="feature-2"
-                        class="collapse"
-                        data-bs-parent="#accordion-service"
-                      >
+                      <div id="carl-action" class="collapse" data-bs-parent="#accordion-carl">
                         <div class="accordion-content">
-                          <p class="service-desc text-black-56">
-                            Role-based access control limits who can sell, adjust
-                            stock, manage vendors or read reports. Audit trails
-                            record those operational changes so a growing team
-                            can trace who did what, which matters once more than
-                            the owner is on the system.
+                          <p class="service-desc text-black-56 case-lead">
+                            I worked on development and product hardening across the operating modules.
                           </p>
+                          <ul class="service-desc text-black-56 case-list">
+                            <li>Point of sale, so a sale updates stock.</li>
+                            <li>Inventory and vendor management, so a vendor receipt updates what the counter can sell.</li>
+                            <li>Team management and role-based access, so only the right people can sell, adjust stock, manage vendors, or read reports.</li>
+                            <li>Audit trails that record those changes.</li>
+                            <li>Reporting that reads the same operational data.</li>
+                            <li>An AI Chief of Staff, still in progress, so an owner can ask about sales, stock, people, and workflows without opening each module.</li>
+                          </ul>
                         </div>
                       </div>
                     </div>
                     <div class="br-line scrolling-effect effectBottom"></div>
-                    <div
-                      class="service-accordion_item scrolling-effect effectBottom"
-                      role="presentation"
-                    >
-                      <div
-                        class="accordion-action collapsed"
-                        data-bs-target="#feature-3"
-                        role="button"
-                        data-bs-toggle="collapse"
-                        aria-controls="feature-3"
-                        aria-expanded="false"
-                      >
-                        <h4 class="text letter-space--2 text-black-72">
-                          Reporting
-                        </h4>
-                        <div class="ic-wrap">
-                          <span class="ic-accordion-custom"></span>
-                        </div>
+                    <div class="service-accordion_item scrolling-effect effectBottom" role="presentation">
+                      <div class="accordion-action collapsed" data-bs-target="#carl-result" role="button" data-bs-toggle="collapse" aria-controls="carl-result" aria-expanded="false">
+                        <h4 class="text letter-space--2 text-black-72">The results</h4>
+                        <div class="ic-wrap"><span class="ic-accordion-custom"></span></div>
                       </div>
-                      <div
-                        id="feature-3"
-                        class="collapse"
-                        data-bs-parent="#accordion-service"
-                      >
+                      <div id="carl-result" class="collapse" data-bs-parent="#accordion-carl">
                         <div class="accordion-content">
-                          <p class="service-desc text-black-56">
-                            Operational reporting is generated from the same
-                            sales, stock and vendor data the counter writes.
-                            Owners get a current view of the business without
-                            exporting each module into a spreadsheet.
-                          </p>
+                          <ul class="service-desc text-black-56 case-list">
+                            <li>The operating modules share one write path.</li>
+                            <li>Owners can run the counter, stock, vendors, and team permissions in Remsana.</li>
+                            <li>Reports come from those records, not from a nightly export.</li>
+                            <li>The AI Chief of Staff is still in progress. It will answer from the same data the counter already writes.</li>
+                          </ul>
                         </div>
                       </div>
                     </div>
                     <div class="br-line scrolling-effect effectBottom"></div>
-                    <div
-                      class="service-accordion_item scrolling-effect effectBottom"
-                      role="presentation"
-                    >
-                      <div
-                        class="accordion-action collapsed"
-                        data-bs-target="#feature-4"
-                        role="button"
-                        data-bs-toggle="collapse"
-                        aria-controls="feature-4"
-                        aria-expanded="false"
-                      >
-                        <h4 class="text letter-space--2 text-black-72">
-                          AI Chief of Staff
-                        </h4>
-                        <div class="ic-wrap">
-                          <span class="ic-accordion-custom"></span>
-                        </div>
+                    <div class="service-accordion_item scrolling-effect effectBottom" role="presentation">
+                      <div class="accordion-action collapsed" data-bs-target="#carl-learning" role="button" data-bs-toggle="collapse" aria-controls="carl-learning" aria-expanded="false">
+                        <h4 class="text letter-space--2 text-black-72">What I learned</h4>
+                        <div class="ic-wrap"><span class="ic-accordion-custom"></span></div>
                       </div>
-                      <div
-                        id="feature-4"
-                        class="collapse"
-                        data-bs-parent="#accordion-service"
-                      >
+                      <div id="carl-learning" class="collapse" data-bs-parent="#accordion-carl">
                         <div class="accordion-content">
-                          <p class="service-desc text-black-56">
-                            In progress: an AI Chief of Staff over the operating
-                            data. An owner asks about sales, stock, people or
-                            workflows and gets an answer drawn from the system,
-                            instead of clicking through every module to assemble
-                            it.
-                          </p>
+                          <ul class="service-desc text-black-56 case-list">
+                            <li>An operating system fails if reporting is a second database.</li>
+                            <li>The audit trail and role checks have to sit on the write path.</li>
+                            <li>Adding them later as an admin screen does not explain who changed stock or who took a payment.</li>
+                            <li>The Chief of Staff is only useful if it uses that same model. A chat layer over exported spreadsheets would repeat the problem the product was built to remove.</li>
+                          </ul>
                         </div>
                       </div>
                     </div>
                   </div>
                 </div>
-                <!-- /Core Features Section -->
+                <!-- /CARL -->
+
 
                 <!-- Contact -->
                 <div id="contact" class="section-contact flat-spacing">
